@@ -1,5 +1,5 @@
 # **********************************************************
-# Copyright (c) 2020-2025 Google, Inc.  All rights reserved.
+# Copyright (c) 2020-2026 Google, Inc.  All rights reserved.
 # **********************************************************
 
 # Dr. Memory: the memory debugger
@@ -56,8 +56,8 @@ jobs:
     - name: Fetch Sources
       run: git fetch --no-tags --depth=1 origin master
 
-    # Install Doxygen.
-    - uses: ssciwr/doxygen-install@v1
+    - name: Install doxygen
+      run: choco install doxygen.install graphviz
 
     - name: Download Packages
       shell: powershell
@@ -97,8 +97,8 @@ jobs:
     - name: Fetch Sources
       run: git fetch --no-tags --depth=1 origin master
 
-    # Install Doxygen.
-    - uses: ssciwr/doxygen-install@v1
+    - name: Install doxygen
+      run: choco install doxygen.install graphviz
 
     - name: Download Packages
       shell: powershell
@@ -138,8 +138,8 @@ jobs:
     - name: Fetch Sources
       run: git fetch --no-tags --depth=1 origin master
 
-    # Install Doxygen.
-    - uses: ssciwr/doxygen-install@v1
+    - name: Install doxygen
+      run: choco install doxygen.install graphviz
 
     - name: Download Packages
       shell: powershell
