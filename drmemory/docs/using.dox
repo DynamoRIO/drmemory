@@ -1,5 +1,5 @@
 /* **********************************************************
- * Copyright (c) 2011-2024 Google, Inc.  All rights reserved.
+ * Copyright (c) 2011-2026 Google, Inc.  All rights reserved.
  * Copyright (c) 2009-2010 VMware, Inc.  All rights reserved.
  * **********************************************************/
 
@@ -364,7 +364,7 @@ While Java applications are not yet officially supported, we welcome
 contributions to help work toward full Android Java support.  To launch an
 Android Java application under Dr. Memory, use a wrapper script and
 point at the script via the \p logwrapper property set on your
-application's name prefixed by \p <tt>wrap.</tt>.  For example, if your
+application's name prefixed by <tt>wrap.</tt>.  For example, if your
 application's name is <tt>com.myco.appname</tt>, set the property for
 <tt>wrap.com.myco.appname</tt>, truncating to 31 characters:
 
@@ -413,8 +413,9 @@ system by selecting <tt>Tools | Settings | Expert Settings</tt> (this step
 is not necessary for Visual Studio Professional or later versions of Visual
 Studio Express).
 
-Next, for Visual Studio 2005 through 2012, select the <tt>Tools | External
-Tools...</tt> menu option to open the External Tools dialog box.  Click Add
+Next, for Visual Studio 2005 through 2012, select the
+<tt>Tools | External Tools...</tt> menu option to open the External Tools
+dialog box. Click Add
 and fill in the fields as follows (adjusting the path to \p drmemory.exe if
 you installed it somewhere else):
 
